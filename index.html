@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music App - The Sonic Gallery</title>
+    
+    <!-- Stitch Global Dependencies -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#47001d",
+              "on-background": "#ffffff",
+              "surface-container-high": "#201f1f",
+              "on-primary-container": "#38005e",
+              "on-error-container": "#ffb2b9",
+              "background": "#0e0e0e",
+              "secondary-container": "#00696e",
+              "on-tertiary-fixed-variant": "#760035",
+              "on-primary-fixed": "#000000",
+              "on-error": "#490013",
+              "surface-container-low": "#131313",
+              "surface": "#0e0e0e",
+              "surface-container": "#1a1919",
+              "on-secondary-container": "#dffdff",
+              "tertiary-fixed-dim": "#ff769e",
+              "on-primary": "#490078",
+              "inverse-surface": "#fcf8f8",
+              "surface-variant": "#262626",
+              "on-secondary": "#00575b",
+              "surface-dim": "#0e0e0e",
+              "on-surface": "#ffffff",
+              "outline": "#777575",
+              "secondary-fixed-dim": "#00e5ee",
+              "inverse-primary": "#8534c4",
+              "on-primary-fixed-variant": "#450073",
+              "secondary-fixed": "#00f4fe",
+              "surface-bright": "#2c2c2c",
+              "error-dim": "#d73357",
+              "on-secondary-fixed-variant": "#006266",
+              "secondary-dim": "#00e5ee",
+              "error": "#ff6e84",
+              "tertiary": "#ff6b98",
+              "tertiary-container": "#fc0078",
+              "on-tertiary-container": "#000000",
+              "surface-container-highest": "#262626",
+              "error-container": "#a70138",
+              "primary-fixed-dim": "#bd6efe",
+              "on-surface-variant": "#adaaaa",
+              "primary-container": "#c782ff",
+              "on-secondary-fixed": "#004346",
+              "tertiary-fixed": "#ff8eac",
+              "surface-container-lowest": "#000000",
+              "primary-fixed": "#c782ff",
+              "secondary": "#00f4fe",
+              "primary-dim": "#c57eff",
+              "primary": "#d095ff",
+              "surface-tint": "#d095ff",
+              "tertiary-dim": "#e4006c",
+              "on-tertiary-fixed": "#380015",
+              "outline-variant": "#494847",
+              "inverse-on-surface": "#565554"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            animation: {
+              'spin-slow': 'spin 12s linear infinite',
+            }
+          },
+        },
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+.track-list-container {
+  margin-bottom: var(--spacing-20);
+}
+
+.list-header {
+  margin-bottom: var(--spacing-6);
+  color: var(--on-surface);
+}
+
+.track-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.track-item {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-2) var(--spacing-6);
+  border-radius: 0.5rem;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.track-item:hover {
+  background: var(--surface-container-high);
+}
+
+.track-num {
+  width: 40px;
+  color: var(--outline);
+}
+
+.track-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.track-title {
+  color: var(--on-surface);
+  font-weight: 500;
+}
+
+.track-artist {
+  color: var(--outline);
+}
+
+.track-plays, .track-time {
+  width: 80px;
+  color: var(--outline);
+  text-align: right;
+}

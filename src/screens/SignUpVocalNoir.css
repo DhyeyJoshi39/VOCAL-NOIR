@@ -1,0 +1,22 @@
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.glass-input {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05)
+    }
+.glass-input:focus {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: #d095ff;
+    outline: none
+    }
+.vertical-text {
+    writing-mode: vertical-rl;
+    text-orientation: mixed
+    }
+.bg-sonic-hero {
+    background-image: linear-gradient(to right, rgba(14, 14, 14, 0.9), rgba(14, 14, 14, 0.2)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuCJVMPHI06wnFgV4IDW5KRN5l0hf3YyqPrjcN5qNDO1TjHSoI8K5Ep7gVDznEh8bQ6euFGrz62OBn3OzRG-7Ll25FdP2l7zBq-U3RjlSv1Sw6newrMb3_lOFY_DEO6gwpbBh1goz26Zkhq0zKt8tYHwmK2t5VFNQxQLzWc7hEkkFsrlcAtZZsSbQop_HEXS6idtI2TFqnrnx_j3o784-XqnoJILkq2Qy09Hm6OV_n8Vt3ACBA0uf2nBOxse-Md2QO2w_vPx6dzLqmU);
+    background-size: cover;
+    background-position: center
+    }

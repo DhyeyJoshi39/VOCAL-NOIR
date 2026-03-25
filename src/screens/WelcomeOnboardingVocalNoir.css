@@ -1,0 +1,10 @@
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.text-glow {
+    text-shadow: 0 0 30px rgba(208, 149, 255, 0.4)
+    }
+.bg-noise {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBlfgEv4ZTicCz1rhbzgDYk4d62Ebz4P2QDMRFH1ne0SkYGY0CxqlQP7Fl5i-lGOcTI8wRCBJrDWGkbE4hkenU9n3reoh3pizPdBZ4QkBBHXC3kqQo2SeQDj6yJf1nR2DE0NjOQO3eBoEHSAujQEbjOy1CLZhvLRXVhgSjdy0lePKhth3bS60NqnqHi41O71Cx8gNADXw5NqJCUzRsf8nttBiONZxOAKNcBOGT2sIKBfKFqnReyrBpDHchzjT1OZ2MdhIUxxypHMLo);
+    opacity: 0.03
+    }

@@ -1,0 +1,78 @@
+.glass-player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-6);
+  z-index: 100;
+  gap: var(--spacing-6);
+}
+
+.player-now-playing {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  width: 300px;
+}
+
+.player-art {
+  width: 56px;
+  height: 56px;
+  border-radius: 0.5rem; /* lg / 2 */
+  object-fit: cover;
+}
+
+.player-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.player-title {
+  color: var(--on-surface);
+  font-weight: 600;
+}
+
+.player-artist {
+  color: var(--outline);
+}
+
+.player-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-6);
+  flex: 1;
+  justify-content: center;
+}
+
+.control-btn {
+  background: transparent;
+  border: none;
+  color: var(--on-surface);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.control-btn:hover {
+  color: var(--primary-color);
+}
+
+.play-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--surface-container-highest);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.player-volume {
+  width: 300px;
+  display: flex;
+  justify-content: flex-end;
+  color: var(--outline);
+}

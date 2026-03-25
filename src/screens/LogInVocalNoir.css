@@ -1,0 +1,16 @@
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(14, 14, 14, 0.7);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+        }
+        .sonic-glow {
+            box-shadow: 0 0 40px -10px rgba(208, 149, 255, 0.4);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(208, 149, 255, 0.3);
+        }
+    

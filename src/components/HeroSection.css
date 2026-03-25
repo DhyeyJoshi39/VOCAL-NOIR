@@ -1,0 +1,64 @@
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-20);
+  gap: var(--spacing-10);
+}
+
+.hero-content {
+  flex: 1;
+  z-index: 2;
+}
+
+.genre-tag {
+  color: var(--secondary-color);
+  background: var(--surface-container-high);
+  padding: 0.4rem 1rem;
+  border-radius: var(--spacing-2);
+  display: inline-block;
+  margin-bottom: var(--spacing-6);
+}
+
+.hero-title {
+  margin-bottom: var(--spacing-6);
+  margin-right: -100px; /* Intentional Asymmetry */
+  position: relative;
+  z-index: 3;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  color: var(--on-surface);
+}
+
+.hero-desc {
+  margin-bottom: var(--spacing-6);
+  max-width: 400px;
+  color: var(--outline);
+}
+
+.hero-image-container {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 1rem; /* lg */
+  position: relative;
+  z-index: 1;
+}
+
+.hero-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  right: 0;
+  background: var(--primary-color);
+  filter: blur(80px);
+  opacity: 0.3;
+  border-radius: 50%;
+  z-index: 0;
+}
